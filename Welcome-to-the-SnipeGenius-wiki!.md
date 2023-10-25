@@ -68,3 +68,7 @@ SnipeGenius is a sniping bot designed to monitor newly created trading pair even
 - **Code**: Feel free to fork SnipeGenius and submit your pull requests. We appreciate your effort to help improve the codebase.
 - **Documentation**: Help us improve the documentation to make SnipeGenius more accessible to the community. Whether it's typo corrections or whole tutorials, your contributions are crucial.
 - **Testing**: Assist us in improving the stability and reliability of SnipeGenius by testing it in different environments and reporting any problems.
+
+### License
+
+SnipeGenius is proprietary software. The use, distribution, and modification of this software is governed by the license agreement provided in the LICENSE file in this repository.
